@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey folks, I'm VividMeadow79
 
-<!--
-**VividMeadow79/VividMeadow79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code. Coffee. Repeat. Cloud engineer.
 
-Here are some ideas to get you started:
+> Lifelong learner. | Software architect | Bash | Finnish & Bulgarian 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Perl, C#, Python & Flask, Dart, Go & Docker, Zig, JavaScript & Node.js
+
+### When I'm not coding
+
+- Enjoys blogging and retro computing
+- Weekends are for side projects and long walks
+
+### Languages
+
+- Speaks Danish
+
+### A few things about me
+
+- 📍 Based in Turin Italy
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Indonesian and Portuguese
+
+### Off the clock
+
+- ⚡ I learned Git before I learned HTML.
